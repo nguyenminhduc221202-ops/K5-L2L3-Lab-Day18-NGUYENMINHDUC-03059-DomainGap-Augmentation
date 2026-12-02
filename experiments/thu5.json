@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu1, lọc bỏ ảnh đêm (night=0) và sương mù (fog=0) trong 200 ảnh synth để gần điều kiện ban ngày của ảnh thật hơn.",
+  "real": 1,
+  "synth": {"count": 200, "night": 0, "fog": 0},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

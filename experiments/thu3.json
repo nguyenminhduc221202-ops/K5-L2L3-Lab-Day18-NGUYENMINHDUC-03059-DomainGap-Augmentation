@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu1 (30 thật + 200 synth), bật thêm lật ngang fliplr=0.5 để đo riêng tác động của augmentation đơn giản.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {"fliplr": 0.5},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,16 @@
+{
+  "note": "Từ thu1, dùng augmentation nâng cao offline (style FDA + dán thêm car/person cỡ nhỏ lên ảnh synth) để giảm domain gap.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {},
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda",
+    "paste_car": 2,
+    "paste_person": 2
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
